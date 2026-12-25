@@ -2,9 +2,9 @@
 cask "barsql" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.4.3"
-  sha256 arm:   "4fb9e8466ab3b8fd9708d15974897372849f5dd2851ead37fecac3eefc64e8e4",
-         intel: "a60dbcc6b0c36ddd9d26cfbd0c059a6c8c7aa0db13bb5d86d804092a89e852dd"
+  version "1.4.4"
+  sha256 arm:   "c6cb8edbd4ac328f53d7fc7607a916a608b78743415ea884fcf185d02db52de2",
+         intel: "2f48277ff9baa7bd491d9729428ce96a0e56c092689b9356f54b15b2b871bc89"
 
   url "https://github.com/Bare7a/BarSQL/releases/download/v#{version}/BarSQL-darwin-#{arch}.zip"
   name "BarSQL"
